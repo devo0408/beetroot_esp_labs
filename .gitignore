@@ -1,0 +1,62 @@
+# ===== ESP-IDF build output =====
+build/
+build-*/
+cmake-build-*/
+
+# sdkconfig: keep `sdkconfig` (or `sdkconfig.defaults`), ignore backups
+sdkconfig.old
+sdkconfig.*.old
+
+# Component Manager
+managed_components/
+# dependencies.lock is recommended to be committed for reproducible builds
+
+# ===== Espressif-IDE / Eclipse =====
+# .project, .cproject and .settings/ are kept so the project can be imported
+.metadata/
+.recommenders/
+RemoteSystemsTempFiles/
+.launches/
+*.launch.bak
+.externalToolBuilders/
+.autotools
+.loadpath
+.factorypath
+.pydevproject
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+
+# ===== clangd / LSP =====
+.cache/
+compile_commands.json
+
+# ===== Other IDEs =====
+.vscode/
+.idea/
+*.code-workspace
+
+# ===== Python / tooling =====
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ===== Debug / flashing artifacts =====
+*.elf
+*.map
+*.bin
+*.hex
+core
+coredump*
+*.log
+openocd.log
+
+# ===== OS files =====
+.DS_Store
+Thumbs.db
+Desktop.ini
